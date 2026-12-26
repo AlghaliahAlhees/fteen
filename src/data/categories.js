@@ -1,0 +1,18 @@
+export const CATEGORIES = [
+  { id: 'quran', name: 'القرآن الكريم', icon: '📖' },
+  { id: 'islamic', name: 'إسلاميات وسيرة', icon: '🕌' },
+  { id: 'kuwait', name: 'الكويت والخليج', icon: '🇰🇼' },
+  { id: 'kuwaiti_heritage', name: 'أغاني وأشعار كويتية تراثية', icon: '🎶' },
+  { id: 'history', name: 'تاريخ', icon: '🏛️' },
+  { id: 'geography', name: 'جغرافيا وعواصم', icon: '🌍' },
+  { id: 'sports', name: 'رياضة وكرة قدم', icon: '⚽' },
+  { id: 'literature', name: 'أدب ولغة عربية', icon: '📚' },
+  { id: 'movies', name: 'أفلام ومسلسلات', icon: '🎬' },
+  { id: 'riddles', name: 'ألغاز وذكاء', icon: '🧩' },
+  { id: 'animals', name: 'عالم الحيوان والطبيعة', icon: '🦁' },
+  { id: 'cars_brands', name: 'سيارات وعلامات تجارية', icon: '🚗' },
+  { id: 'food_culture', name: 'أكلات وثقافات الشعوب', icon: '🍽️' },
+  { id: 'games_anime', name: 'ألعاب فيديو وأنمي', icon: '🎮' },
+  { id: 'gulf_drama', name: 'مسرحيات ومسلسلات خليجية', icon: '🎭' },
+  { id: 'general', name: 'معلومات عامة', icon: '🧠' },
+];
